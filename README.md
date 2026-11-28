@@ -24,7 +24,7 @@ I enjoy organising large amounts of technical information into content that read
 |---|---|
 | **Documentation** | API and developer docs, UX writing, in-app help, user guides, release notes, information architecture and usability |
 | **AI and automation** | Claude, WriterAI, Copilot, Now Assist, ChatGPT, Train (AI video docs), Lovable, generative AI, prompt engineering |
-| **Tools and platforms** | DITA/XML, oXygen, Arbortext, MadCap Flare, JIRA, Confluence, Git/GitHub, Swagger/OAS 3.0, Postman, Adobe Captivate, Adobe InDesign, RoboHelp |
+| **Tools and platforms** | DITA/XML, oXygen, MadCap Flare, JIRA, Confluence, Git/GitHub, Swagger/OAS 3.0, Postman, Adobe Captivate, Adobe InDesign, RoboHelp |
 | **Methodologies** | SDLC, DDLC, style guide development, single-sourcing, topic-based authoring, content reusability and metadata frameworks, online publishing, online help development |
 
 ---
